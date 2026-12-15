@@ -4,7 +4,7 @@ Personal portfolio of **Prajwal Srinivas** — software, cloud, DevOps and AI en
 
 | Page | What it is |
 | --- | --- |
-| [`index.html`](index.html) | Scroll-driven portfolio: five projects, each with its own animated scene |
+| [`index.html`](index.html) | Scroll-driven portfolio: eight projects, each with its own animated scene |
 | [`classic.html`](classic.html) | Single-page version: work mosaic, experience, stack |
 
 Both are **standalone single files** — fonts and images are inlined as data URIs,
